@@ -1,0 +1,371 @@
+{
+ "type": "perso",
+ "nom": "Achats perso",
+ "prefixe_recherche": "👕",
+ "groupes": {
+  "t-shirt": "tshirts",
+  "sweat": "hauts",
+  "chemise": "hauts",
+  "jean": "bas",
+  "pantalon": "bas"
+ },
+ "mots_exclus": [
+  "femme!",
+  "woman",
+  "women",
+  "fille!",
+  "enfant",
+  "kids!",
+  "junior",
+  "fluo",
+  "neon",
+  "rose!",
+  "fuchsia",
+  "violet",
+  "lila",
+  "jaune",
+  "orange!",
+  "turquoise",
+  "tie dye",
+  "tie-dye",
+  "tiedye",
+  "leopard",
+  "camouflage",
+  "camo!",
+  "paillette",
+  "sequin",
+  "destroy",
+  "dechire",
+  "troue",
+  "cropped",
+  "crop!",
+  "skinny",
+  "flare",
+  "pattes d eph",
+  "hawai",
+  "fleuri",
+  "a fleurs",
+  "halloween",
+  "noel!",
+  "deguisement",
+  "costume!",
+  "pyjama",
+  "maillot de bain"
+ ],
+ "commentaire": "Plafond = prix sous lequel se trouvent 25 % des annonces de la marque en taille M / W32-33 (mesures des 25 et 26/11/2026).",
+ "marques": [
+  {
+   "nom": "Patagonia",
+   "mots": [
+    "patagonia"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 14.3,
+     "habituel": 21.7
+    },
+    "hauts": {
+     "max": 30.1,
+     "habituel": 41.9
+    },
+    "bas": {
+     "max": 31.1,
+     "habituel": 42.7
+    }
+   }
+  },
+  {
+   "nom": "Knowledge Cotton",
+   "mots": [
+    "knowledge cotton",
+    "knowledgecotton"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 6.0,
+     "habituel": 11.2
+    },
+    "hauts": {
+     "max": 10.2,
+     "habituel": 15.9
+    },
+    "bas": {
+     "max": 10.2,
+     "habituel": 16.4
+    }
+   }
+  },
+  {
+   "nom": "Carhartt",
+   "mots": [
+    "carhartt"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 11.2,
+     "habituel": 16.4
+    },
+    "hauts": {
+     "max": 21.7,
+     "habituel": 29.1
+    },
+    "bas": {
+     "max": 21.7,
+     "habituel": 32.0
+    }
+   }
+  },
+  {
+   "nom": "Norse Projects",
+   "mots": [
+    "norse projects",
+    "norse"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 16.4,
+     "habituel": 21.7
+    },
+    "hauts": {
+     "max": 26.9,
+     "habituel": 32.2
+    },
+    "bas": {
+     "max": 31.1,
+     "habituel": 42.7
+    }
+   }
+  },
+  {
+   "nom": "Edwin",
+   "mots": [
+    "edwin!"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 9.1,
+     "habituel": 15.4
+    },
+    "hauts": {
+     "max": 19.6,
+     "habituel": 26.9
+    },
+    "bas": {
+     "max": 32.2,
+     "habituel": 42.7
+    }
+   }
+  },
+  {
+   "nom": "Octobre",
+   "mots": [
+    "octobre"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 14.3,
+     "habituel": 21.7
+    },
+    "hauts": {
+     "max": 34.3,
+     "habituel": 48.0
+    },
+    "bas": {
+     "max": 35.4,
+     "habituel": 48.0
+    }
+   }
+  },
+  {
+   "nom": "Asphalte",
+   "mots": [
+    "asphalte"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 14.0,
+     "habituel": 22.0
+    },
+    "hauts": {
+     "max": 31.1,
+     "habituel": 42.7
+    },
+    "bas": {
+     "max": 32.2,
+     "habituel": 53.2
+    }
+   }
+  },
+  {
+   "nom": "Maison Labiche",
+   "mots": [
+    "maison labiche",
+    "labiche"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 12.2,
+     "habituel": 16.4
+    },
+    "hauts": {
+     "max": 19.6,
+     "habituel": 32.2
+    },
+    "bas": {
+     "max": 26.9,
+     "habituel": 42.7
+    }
+   }
+  },
+  {
+   "nom": "A.P.C.",
+   "mots": [
+    "a.p.c",
+    "apc!"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 16.4,
+     "habituel": 24.1
+    },
+    "hauts": {
+     "max": 31.1,
+     "habituel": 42.7
+    },
+    "bas": {
+     "max": 35.4,
+     "habituel": 51.1
+    }
+   }
+  },
+  {
+   "nom": "Asket",
+   "mots": [
+    "asket"
+   ],
+   "plafonds": {
+    "hauts": {
+     "max": 37.5,
+     "habituel": 52.7
+    },
+    "bas": {
+     "max": 31.1,
+     "habituel": 42.7
+    },
+    "tshirts": {
+     "max": 15.0,
+     "habituel": 25.0
+    }
+   }
+  },
+  {
+   "nom": "Maison Standards",
+   "mots": [
+    "maison standards"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 11.2,
+     "habituel": 16.4
+    },
+    "hauts": {
+     "max": 13.3,
+     "habituel": 21.7
+    },
+    "bas": {
+     "max": 16.4,
+     "habituel": 26.9
+    }
+   }
+  },
+  {
+   "nom": "Sandro",
+   "mots": [
+    "sandro"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 12.2,
+     "habituel": 19.6
+    },
+    "hauts": {
+     "max": 23.8,
+     "habituel": 32.2
+    },
+    "bas": {
+     "max": 21.7,
+     "habituel": 31.1
+    }
+   }
+  },
+  {
+   "nom": "Fursac",
+   "mots": [
+    "fursac"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 21.7,
+     "habituel": 32.2
+    },
+    "hauts": {
+     "max": 25.9,
+     "habituel": 37.5
+    },
+    "bas": {
+     "max": 23.8,
+     "habituel": 41.6
+    }
+   }
+  },
+  {
+   "nom": "American Vintage",
+   "mots": [
+    "american vintage"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 8.2,
+     "habituel": 13.3
+    },
+    "hauts": {
+     "max": 14.3,
+     "habituel": 20.6
+    },
+    "bas": {
+     "max": 14.3,
+     "habituel": 22.8
+    }
+   }
+  },
+  {
+   "nom": "Portuguese Flannel",
+   "mots": [
+    "portuguese flannel"
+   ],
+   "plafonds": {
+    "hauts": {
+     "max": 41.5,
+     "habituel": 48.0
+    }
+   }
+  }
+ ],
+ "mots_exclus_par_categorie": {
+  "bas": [
+   "slim",
+   "skinny",
+   "super slim",
+   "extra slim",
+   "jegging",
+   "511!",
+   "510!",
+   "512!",
+   "519!"
+  ]
+ },
+ "pays_vendeur": [
+  "FR"
+ ],
+ "prefixe_transfert": "🍳"
+}

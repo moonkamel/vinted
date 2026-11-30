@@ -72,7 +72,8 @@ SYSTEM_PROMPT = (Path(__file__).with_name("reference.md")).read_text(encoding="u
 RULES_FILES = [f.strip() for f in os.environ.get("RULES_FILES", os.environ.get("RULES_FILE", "rules.json,rules-mode.json")).split(",")
                if f.strip() and (Path(__file__).with_name(f.strip())).exists()]
 # Le module cartes Pokémon (rules-pokemon.json) est toujours chargé, même si RULES_FILES ne le cite pas.
-for _extra in ("rules-pokemon.json", "rules-perso.json"):
+# PERSO_RULES : fichier des achats perso de cet analyste (un 2e analyste pour un ami a le sien)
+for _extra in ("rules-pokemon.json", os.environ.get("PERSO_RULES", "rules-perso.json")):
     if (Path(__file__).with_name(_extra)).exists() and _extra not in RULES_FILES:
         RULES_FILES.append(_extra)
 RULESETS = [json.loads((Path(__file__).with_name(f)).read_text(encoding="utf-8")) for f in RULES_FILES]
