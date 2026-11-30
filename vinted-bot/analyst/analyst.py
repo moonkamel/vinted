@@ -687,7 +687,8 @@ def country_ok(rs: dict[str, Any], job: dict[str, Any]) -> tuple[bool, str]:
     return c in rs["pays_vendeur"], c or "pays inconnu"
 
 
-GROUP_LABEL = {"tshirts": "T-shirt", "hauts": "Sweat / chemise", "bas": "Jean / pantalon", "casquettes": "Casquette"}
+GROUP_LABEL = {"tshirts": "T-shirt", "hauts": "Sweat / chemise", "bas": "Jean / pantalon", "casquettes": "Casquette",
+               "vestes": "Veste", "chaussures": "Chaussures"}
 
 
 def perso_job(job: dict[str, Any]) -> bool:

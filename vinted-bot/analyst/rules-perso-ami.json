@@ -1,13 +1,15 @@
 {
  "type": "perso",
- "nom": "Achats perso",
+ "nom": "Achats perso (ami)",
  "prefixe_recherche": "👕",
  "groupes": {
   "t-shirt": "tshirts",
   "sweat": "hauts",
   "chemise": "hauts",
+  "veste": "vestes",
   "jean": "bas",
-  "pantalon": "bas"
+  "pantalon": "bas",
+  "chaussure": "chaussures"
  },
  "mots_exclus": [
   "femme!",
@@ -17,81 +19,294 @@
   "enfant",
   "kids!",
   "junior",
-  "fluo",
-  "neon",
-  "rose!",
-  "fuchsia",
-  "violet",
-  "lila",
-  "jaune",
-  "orange!",
-  "turquoise",
-  "tie dye",
-  "tie-dye",
-  "tiedye",
-  "leopard",
-  "camouflage",
-  "camo!",
-  "paillette",
-  "sequin",
-  "destroy",
-  "dechire",
-  "troue",
-  "cropped",
-  "crop!",
-  "skinny",
-  "flare",
-  "pattes d eph",
-  "hawai",
-  "fleuri",
-  "a fleurs",
   "halloween",
-  "noel!",
   "deguisement",
   "costume!",
-  "pyjama",
-  "maillot de bain"
+  "pyjama"
  ],
- "commentaire": "Plafond = prix sous lequel se trouvent 25 % des annonces de la marque en taille M / W32-33 (mesures des 25 et 26/11/2026).",
+ "mots_exclus_par_categorie": {},
+ "pays_vendeur": [
+  "FR"
+ ],
  "marques": [
   {
-   "nom": "Patagonia",
+   "nom": "Thrasher",
    "mots": [
-    "patagonia"
+    "thrasher"
    ],
    "plafonds": {
     "tshirts": {
-     "max": 14.3,
+     "max": 13.8,
      "habituel": 21.7
     },
     "hauts": {
-     "max": 30.1,
-     "habituel": 41.9
+     "max": 23.8,
+     "habituel": 37.5
     },
-    "bas": {
-     "max": 31.1,
-     "habituel": 42.7
+    "vestes": {
+     "max": 42.7,
+     "habituel": 53.2
     }
    }
   },
   {
-   "nom": "Knowledge Cotton",
+   "nom": "Nike ACG",
    "mots": [
-    "knowledge cotton",
-    "knowledgecotton"
+    "acg!"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 24.9,
+     "habituel": 32.2
+    },
+    "hauts": {
+     "max": 34.3,
+     "habituel": 42.6
+    },
+    "vestes": {
+     "max": 37.5,
+     "habituel": 66.3
+    },
+    "bas": {
+     "max": 41.6,
+     "habituel": 63.7
+    },
+    "chaussures": {
+     "max": 38.5,
+     "habituel": 74.2
+    }
+   }
+  },
+  {
+   "nom": "Oakley",
+   "mots": [
+    "oakley"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 13.3,
+     "habituel": 22.2
+    },
+    "hauts": {
+     "max": 18.6,
+     "habituel": 26.9
+    },
+    "vestes": {
+     "max": 48.0,
+     "habituel": 73.2
+    },
+    "bas": {
+     "max": 21.7,
+     "habituel": 37.5
+    },
+    "chaussures": {
+     "max": 62.6,
+     "habituel": 94.2
+    }
+   }
+  },
+  {
+   "nom": "Obey",
+   "mots": [
+    "obey!"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 11.2,
+     "habituel": 16.4
+    },
+    "hauts": {
+     "max": 21.7,
+     "habituel": 33.2
+    },
+    "vestes": {
+     "max": 32.2,
+     "habituel": 53.2
+    },
+    "bas": {
+     "max": 21.7,
+     "habituel": 37.5
+    }
+   }
+  },
+  {
+   "nom": "Quiksilver",
+   "mots": [
+    "quiksilver",
+    "quicksilver"
    ],
    "plafonds": {
     "tshirts": {
      "max": 6.0,
-     "habituel": 11.2
+     "habituel": 9.1
     },
     "hauts": {
-     "max": 10.2,
-     "habituel": 15.9
+     "max": 9.1,
+     "habituel": 16.4
+    },
+    "vestes": {
+     "max": 19.6,
+     "habituel": 29.6
     },
     "bas": {
-     "max": 10.2,
+     "max": 9.1,
      "habituel": 16.4
+    },
+    "chaussures": {
+     "max": 8.1,
+     "habituel": 16.4
+    }
+   }
+  },
+  {
+   "nom": "Huf",
+   "mots": [
+    "huf!"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 9.1,
+     "habituel": 15.4
+    },
+    "hauts": {
+     "max": 16.4,
+     "habituel": 26.9
+    },
+    "vestes": {
+     "max": 25.9,
+     "habituel": 42.7
+    },
+    "bas": {
+     "max": 23.8,
+     "habituel": 41.6
+    }
+   }
+  },
+  {
+   "nom": "Eider",
+   "mots": [
+    "eider!"
+   ],
+   "plafonds": {
+    "hauts": {
+     "max": 6.0,
+     "habituel": 11.2
+    },
+    "vestes": {
+     "max": 24.9,
+     "habituel": 37.5
+    },
+    "bas": {
+     "max": 16.4,
+     "habituel": 21.7
+    }
+   }
+  },
+  {
+   "nom": "Salomon",
+   "mots": [
+    "salomon"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 9.1,
+     "habituel": 16.4
+    },
+    "hauts": {
+     "max": 17.5,
+     "habituel": 28.5
+    },
+    "vestes": {
+     "max": 42.7,
+     "habituel": 74.2
+    },
+    "bas": {
+     "max": 32.2,
+     "habituel": 53.2
+    },
+    "chaussures": {
+     "max": 53.2,
+     "habituel": 77.3
+    }
+   }
+  },
+  {
+   "nom": "DDP",
+   "mots": [
+    "ddp!"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 4.9,
+     "habituel": 7.0
+    },
+    "hauts": {
+     "max": 7.0,
+     "habituel": 11.2
+    },
+    "vestes": {
+     "max": 16.4,
+     "habituel": 21.7
+    },
+    "bas": {
+     "max": 8.1,
+     "habituel": 11.2
+    }
+   }
+  },
+  {
+   "nom": "Mizuno",
+   "mots": [
+    "mizuno"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 9.1,
+     "habituel": 14.3
+    },
+    "hauts": {
+     "max": 12.2,
+     "habituel": 18.0
+    },
+    "vestes": {
+     "max": 16.4,
+     "habituel": 24.9
+    },
+    "bas": {
+     "max": 9.1,
+     "habituel": 16.4
+    },
+    "chaussures": {
+     "max": 42.7,
+     "habituel": 67.4
+    }
+   }
+  },
+  {
+   "nom": "Asics",
+   "mots": [
+    "asics"
+   ],
+   "plafonds": {
+    "tshirts": {
+     "max": 6.0,
+     "habituel": 8.1
+    },
+    "hauts": {
+     "max": 11.2,
+     "habituel": 16.4
+    },
+    "vestes": {
+     "max": 16.4,
+     "habituel": 22.8
+    },
+    "bas": {
+     "max": 12.2,
+     "habituel": 19.6
+    },
+    "chaussures": {
+     "max": 37.5,
+     "habituel": 58.5
     }
    }
   },
@@ -102,270 +317,27 @@
    ],
    "plafonds": {
     "tshirts": {
-     "max": 11.2,
-     "habituel": 16.4
-    },
-    "hauts": {
-     "max": 21.7,
-     "habituel": 29.1
-    },
-    "bas": {
-     "max": 21.7,
-     "habituel": 32.0
-    }
-   }
-  },
-  {
-   "nom": "Norse Projects",
-   "mots": [
-    "norse projects",
-    "norse"
-   ],
-   "plafonds": {
-    "tshirts": {
-     "max": 16.4,
-     "habituel": 21.7
-    },
-    "hauts": {
-     "max": 26.9,
-     "habituel": 32.2
-    },
-    "bas": {
-     "max": 31.1,
-     "habituel": 42.7
-    }
-   }
-  },
-  {
-   "nom": "Edwin",
-   "mots": [
-    "edwin!"
-   ],
-   "plafonds": {
-    "tshirts": {
-     "max": 9.1,
-     "habituel": 15.4
-    },
-    "hauts": {
-     "max": 19.6,
-     "habituel": 26.9
-    },
-    "bas": {
-     "max": 32.2,
-     "habituel": 42.7
-    }
-   }
-  },
-  {
-   "nom": "Octobre",
-   "mots": [
-    "octobre"
-   ],
-   "plafonds": {
-    "tshirts": {
-     "max": 14.3,
-     "habituel": 21.7
-    },
-    "hauts": {
-     "max": 34.3,
-     "habituel": 48.0
-    },
-    "bas": {
-     "max": 35.4,
-     "habituel": 48.0
-    }
-   }
-  },
-  {
-   "nom": "Asphalte",
-   "mots": [
-    "asphalte"
-   ],
-   "plafonds": {
-    "tshirts": {
-     "max": 14.0,
-     "habituel": 22.0
-    },
-    "hauts": {
-     "max": 31.1,
-     "habituel": 42.7
-    },
-    "bas": {
-     "max": 32.2,
-     "habituel": 53.2
-    }
-   }
-  },
-  {
-   "nom": "Maison Labiche",
-   "mots": [
-    "maison labiche",
-    "labiche"
-   ],
-   "plafonds": {
-    "tshirts": {
      "max": 12.2,
-     "habituel": 16.4
-    },
-    "hauts": {
-     "max": 19.6,
-     "habituel": 32.2
-    },
-    "bas": {
-     "max": 26.9,
-     "habituel": 42.7
-    }
-   }
-  },
-  {
-   "nom": "A.P.C.",
-   "mots": [
-    "a.p.c",
-    "apc!"
-   ],
-   "plafonds": {
-    "tshirts": {
-     "max": 16.4,
-     "habituel": 24.1
-    },
-    "hauts": {
-     "max": 31.1,
-     "habituel": 42.7
-    },
-    "bas": {
-     "max": 35.4,
-     "habituel": 51.1
-    }
-   }
-  },
-  {
-   "nom": "Asket",
-   "mots": [
-    "asket"
-   ],
-   "plafonds": {
-    "hauts": {
-     "max": 37.5,
-     "habituel": 52.7
-    },
-    "bas": {
-     "max": 31.1,
-     "habituel": 42.7
-    },
-    "tshirts": {
-     "max": 15.0,
-     "habituel": 25.0
-    }
-   }
-  },
-  {
-   "nom": "Maison Standards",
-   "mots": [
-    "maison standards"
-   ],
-   "plafonds": {
-    "tshirts": {
-     "max": 11.2,
-     "habituel": 16.4
-    },
-    "hauts": {
-     "max": 13.3,
-     "habituel": 21.7
-    },
-    "bas": {
-     "max": 16.4,
-     "habituel": 26.9
-    }
-   }
-  },
-  {
-   "nom": "Sandro",
-   "mots": [
-    "sandro"
-   ],
-   "plafonds": {
-    "tshirts": {
-     "max": 12.2,
-     "habituel": 19.6
+     "habituel": 17.5
     },
     "hauts": {
      "max": 23.8,
      "habituel": 32.2
     },
+    "vestes": {
+     "max": 58.5,
+     "habituel": 79.5
+    },
     "bas": {
-     "max": 21.7,
-     "habituel": 31.1
-    }
-   }
-  },
-  {
-   "nom": "Fursac",
-   "mots": [
-    "fursac"
-   ],
-   "plafonds": {
-    "tshirts": {
      "max": 21.7,
      "habituel": 32.2
     },
-    "hauts": {
-     "max": 25.9,
-     "habituel": 37.5
-    },
-    "bas": {
-     "max": 23.8,
-     "habituel": 41.6
-    }
-   }
-  },
-  {
-   "nom": "American Vintage",
-   "mots": [
-    "american vintage"
-   ],
-   "plafonds": {
-    "tshirts": {
-     "max": 8.2,
-     "habituel": 13.3
-    },
-    "hauts": {
-     "max": 14.3,
-     "habituel": 20.6
-    },
-    "bas": {
-     "max": 14.3,
-     "habituel": 22.8
-    }
-   }
-  },
-  {
-   "nom": "Portuguese Flannel",
-   "mots": [
-    "portuguese flannel"
-   ],
-   "plafonds": {
-    "hauts": {
-     "max": 41.5,
-     "habituel": 48.0
+    "chaussures": {
+     "max": 63.7,
+     "habituel": 116.2
     }
    }
   }
  ],
- "mots_exclus_par_categorie": {
-  "bas": [
-   "slim",
-   "skinny",
-   "super slim",
-   "extra slim",
-   "jegging",
-   "511!",
-   "510!",
-   "512!",
-   "519!"
-  ]
- },
- "pays_vendeur": [
-  "FR"
- ],
- "prefixe_transfert": "🍳"
+ "commentaire": "Ami : XL et pointure 46. Plafond = prix sous lequel se trouvent 25 % des annonces de la marque dans sa taille (mesure du 30/11/2026)."
 }
